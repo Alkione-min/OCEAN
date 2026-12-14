@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한화시스템 방산사업 미래 진출·확장 전략 | HD-HHI Enterprise Theme</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Pretendard & Montserrat (HD-HHI 영문/국문 조합 스타일) -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Pretendard', 'sans-serif'],
+                        en: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        hd: {
+                            navy: '#002554',      // Deep Marine Navy
+                            blue: '#0055A5',      // Ocean Blue
+                            green: '#00833E',     // Heritage Green
+                            lightGreen: '#E6F4EC',
+                            tint: '#F4F7FA',      // Marine Tint Section BG
+                            dark: '#0A192F',
+                            border: '#E2E8F0',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FFFFFF;
+            color: #111827;
+            font-family: 'Pretendard', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* HD-HHI 시그니처 비즈니스 카드 호버 효과 */
+        .hd-card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .hd-card:hover {
+            transform: translateY(-6px);
+            border-color: #002554;
+            box-shadow: 0 20px 35px -12px rgba(0, 37, 84, 0.12);
+        }
+        .hd-card-bar {
+            height: 4px;
+            width: 0%;
+            background: linear-gradient(90deg, #002554 0%, #00833E 100%);
+            transition: width 0.35s ease;
+        }
+        .hd-card:hover .hd-card-bar {
+            width: 100%;
+        }
+        /* 히어로 배너 그라데이션 오버레이 */
+        .hero-ocean {
+            background: radial-gradient(circle at 80% 20%, rgba(0, 131, 62, 0.25) 0%, transparent 45%),
+                        linear-gradient(135deg, #001838 0%, #002554 55%, #003B7A 100%);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-hd-navy selection:text-white">
+
+    <!-- 상단 글로벌 헤더 (HD-HHI 클린 화이트 GNB 스타일) -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- 좌측 타이틀 & 뱃지 -->
+            <div class="flex items-center space-x-3">
+                <div class="flex items-center">
+                    <span class="w-2.5 h-6 bg-hd-green inline-block mr-1.5 transform -skew-x-12"></span>
+                    <span class="w-2.5 h-6 bg-hd-navy inline-block transform -skew-x-12"></span>
+                </div>
+                <div>
+                    <span class="font-en text-[11px] font-bold tracking-widest uppercase text-hd-green block leading-none mb-0.5">
+                        DEFENSE STRATEGY 2027–2035
+                    </span>
+                    <span class="font-bold text-base sm:text-lg tracking-tight text-hd-navy">
+                        한화시스템 방산사업 전략
+                    </span>
+                </div>
+            </div>
+            
+            <!-- 중앙 네비게이션 -->
+            <nav class="hidden lg:flex items-center space-x-7 text-sm font-semibold text-slate-700">
+                <a href="#sec-01" class="hover:text-hd-navy transition">핵심방향</a>
+                <a href="#sec-02" class="hover:text-hd-navy transition">주요현황</a>
+                <a href="#sec-03" class="hover:text-hd-navy transition">수출전략</a>
+                <a href="#sec-04" class="hover:text-hd-navy transition">포트폴리오</a>
+                <a href="#sec-05" class="hover:text-hd-navy transition">우주ISR</a>
+                <a href="#sec-06" class="hover:text-hd-navy transition">선별확장</a>
+                <a href="#sec-07" class="hover:text-hd-navy transition">로드맵</a>
+                <a href="#sec-08" class="hover:text-hd-navy transition">검증과제</a>
+            </nav>
+
+            <!-- 우측 유틸리티 버튼 -->
+            <button onclick="copyMarkdown()" id="copyBtn" class="flex items-center space-x-1.5 px-4 py-2 text-xs font-bold bg-hd-navy hover:bg-hd-blue text-white transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span id="copyText">MD 원문 복사</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 히어로 배너 (HD-HHI 비전 슬로건 스타일) -->
+    <section class="hero-ocean text-white py-20 sm:py-28 relative overflow-hidden">
+        <!-- 배경 장식 그리드 라인 -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-wrap items-center gap-3 mb-6">
+                <span class="px-3 py-1 bg-hd-green text-white font-en text-xs font-bold tracking-wider uppercase">
+                    BEYOND DEFENSE, FORWARD TO FUTURE
+                </span>
+                <span class="text-xs sm:text-sm text-blue-200 font-medium">
+                    4조 전략 발표 · 자료 기준일 2026.12.14
+                </span>
+            </div>
+            
+            <h1 class="text-3xl sm:text-5xl lg:text-[56px] font-extrabold tracking-tight leading-[1.18] mb-6">
+                첨단 센서와 지휘통제로 여는<br />
+                <span class="text-emerald-400">한화시스템 방산사업</span> 미래 확장 전략
+            </h1>
+            
+            <p class="text-lg sm:text-xl text-blue-100 font-medium mb-8 max-w-3xl leading-relaxed">
+                2027–2035년 투자 우선순위와 실행 로드맵 — AI 기반 C5ISR과 전자전에 핵심 역량을 집중하고, SAR 군집위성 계약을 발판으로 우주 ISR 영역을 단계적으로 확대합니다.
+            </p>
+
+            <!-- 하단 앵커 퀵 링크 -->
+            <div class="flex flex-wrap gap-3 pt-4 border-t border-white/15">
+                <a href="#sec-01" class="px-5 py-2.5 bg-white text-hd-navy font-bold text-sm hover:bg-emerald-50 transition flex items-center gap-2">
+                    <span>핵심 전략 살펴보기</span>
+                    <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                </a>
+                <a href="#sec-04" class="px-5 py-2.5 bg-transparent border border-white/40 text-white font-semibold text-sm hover:bg-white/10 transition">
+                    포트폴리오 평가표 바로가기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 01. 핵심 전략 방향 (White Section - HD-HHI 사업분야 쇼케이스 스타일) -->
+    <section id="sec-01" class="py-20 sm:py-24 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="font-en text-xs font-bold tracking-[0.2em] text-hd-green uppercase block mb-2">
+                    01 / CORE STRATEGY
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-hd-navy tracking-tight mb-3">
+                    투자는 C5ISR과 전자전에 집중
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    우주 ISR은 군집위성 개발 계약을 이행하며 단계적으로 확대합니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 카드 1 -->
+                <div class="hd-card flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3 py-1 text-xs font-bold bg-hd-navy text-white">집중 투자</span>
+                            <i data-lucide="cpu" class="w-7 h-7 text-hd-navy"></i>
+                        </div>
+                        <span class="font-en text-xs font-bold text-hd-blue tracking-wider uppercase block mb-1">AI C5ISR & SENSOR FUSION</span>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-4">AI 기반 C5ISR 및 센서융합</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            레이더와 전술통신, 지휘통제를 유기적으로 연결하는 전장관리 소프트웨어를 제품화하여 차세대 핵심 성장동력으로 육성합니다.
+                        </p>
+                    </div>
+                    <div class="hd-card-bar"></div>
+                </div>
+
+                <!-- 카드 2 -->
+                <div class="hd-card flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3 py-1 text-xs font-bold bg-hd-navy text-white">집중 투자</span>
+                            <i data-lucide="radio" class="w-7 h-7 text-hd-navy"></i>
+                        </div>
+                        <span class="font-en text-xs font-bold text-hd-blue tracking-wider uppercase block mb-1">EW · SIGINT & C-UAS</span>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-4">전자전·SIGINT 및 대드론 통합</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            전자전 역량을 중심으로 확장하되, 대드론 통합 사업은 고객 수요와 현장 실증 결과에 따라 선별적으로 집중합니다.
+                        </p>
+                    </div>
+                    <div class="hd-card-bar"></div>
+                </div>
+
+                <!-- 카드 3 -->
+                <div class="hd-card flex flex-col justify-between">
+                    <div class="p-8">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3 py-1 text-xs font-bold bg-hd-green text-white">계약 기반 확대</span>
+                            <i data-lucide="satellite" class="w-7 h-7 text-hd-green"></i>
+                        </div>
+                        <span class="font-en text-xs font-bold text-hd-green tracking-wider uppercase block mb-1">SPACE ISR & ANALYTICS</span>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-4">우주 ISR 및 영상분석</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            SAR 탑재체 개발 경험을 바탕으로 지상처리 시스템과 고부가가치 영상분석 소프트웨어 역량을 단계적으로 확대합니다.
+                        </p>
+                    </div>
+                    <div class="hd-card-bar"></div>
+                </div>
+            </div>
+            <p class="text-xs text-slate-400 mt-6 text-right">출처: 4조 보고서 요약 및 최종 전략 권고</p>
+        </div>
+    </section>
+
+    <!-- 02. 기존 방산 역량 (Marine Tint Section - HD-HHI "숫자로 보는 주요 현황" 스타일) -->
+    <section id="sec-02" class="py-20 sm:py-24 bg-hd-tint border-y border-slate-200 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="font-en text-xs font-bold tracking-[0.2em] text-hd-green uppercase block mb-2">
+                    02 / KEY FIGURES & CAPABILITY
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-hd-navy tracking-tight mb-3">
+                    통합 사업의 출발점은 기존 방산 역량
+                </h2>
+                <p class="text-slate-600 text-base">
+                    2026년 1–9월 연결 실적 및 9월 말 방산 수주잔고 기준
+                </p>
+            </div>
+
+            <!-- 대형 넘버링 통계 그리드 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 bg-white border border-slate-200 divide-y md:divide-y-0 md:divide-x divide-slate-200 mb-8">
+                <div class="p-8 sm:p-10">
+                    <span class="font-en text-xs font-bold text-slate-400 uppercase tracking-wider block mb-2">DEFENSE REVENUE SHARE</span>
+                    <div class="font-en text-4xl sm:text-5xl font-extrabold text-hd-navy tracking-tight mb-2">
+                        75.7<span class="text-2xl text-hd-green ml-1">%</span>
+                    </div>
+                    <p class="text-sm font-bold text-slate-800">연결 매출 중 방산 비중</p>
+                </div>
+
+                <div class="p-8 sm:p-10">
+                    <span class="font-en text-xs font-bold text-slate-400 uppercase tracking-wider block mb-2">ORDER BACKLOG</span>
+                    <div class="font-en text-4xl sm:text-5xl font-extrabold text-hd-navy tracking-tight mb-2">
+                        8조 3,956<span class="text-xl font-sans font-bold text-slate-600 ml-1">억 원</span>
+                    </div>
+                    <p class="text-sm font-bold text-slate-800">방산 수주잔고</p>
+                </div>
+
+                <div class="p-8 sm:p-10">
+                    <span class="font-en text-xs font-bold text-slate-400 uppercase tracking-wider block mb-2">OVERSEAS EXPORT SHARE</span>
+                    <div class="font-en text-4xl sm:text-5xl font-extrabold text-hd-green tracking-tight mb-2">
+                        7.2<span class="text-2xl text-hd-navy ml-1">%</span>
+                    </div>
+                    <p class="text-sm font-bold text-slate-800">연결 매출 중 방산 해외 매출 비중</p>
+                </div>
+            </div>
+
+            <!-- 하단 핵심 역량 배너 -->
+            <div class="bg-hd-navy text-white p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div>
+                    <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">CORE COMPETENCY</span>
+                    <h3 class="text-xl font-bold mb-2">센서와 지휘통제 자산을 함께 제품화할 수 있다</h3>
+                    <p class="text-sm text-blue-100">
+                        AESA 레이더와 전자광학, 전술통신, 지휘통제, 전자전, 함정 전투체계에 걸친 사업 경험이 통합의 기반입니다.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 shrink-0">
+                    <span class="px-3 py-1.5 text-xs font-semibold bg-white/10 border border-white/20">AESA 레이더</span>
+                    <span class="px-3 py-1.5 text-xs font-semibold bg-white/10 border border-white/20">전자광학 (EO/IR)</span>
+                    <span class="px-3 py-1.5 text-xs font-semibold bg-white/10 border border-white/20">전술통신·C2</span>
+                    <span class="px-3 py-1.5 text-xs font-semibold bg-white/10 border border-white/20">전자전·함정 CMS</span>
+                </div>
+            </div>
+            <p class="text-xs text-slate-500 mt-4 text-right">출처: 한화시스템 2026년 3분기 분기보고서 및 방산사업 공식 자료</p>
+        </div>
+    </section>
+
+    <!-- 03. 수출 환경 및 외부 분석 (White Section) -->
+    <section id="sec-03" class="py-20 sm:py-24 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="font-en text-xs font-bold tracking-[0.2em] text-hd-green uppercase block mb-2">
+                    03 / GLOBAL MARKET ENVIRONMENT
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-hd-navy tracking-tight mb-3">
+                    수출 고객은 통합과 현지 지원을 함께 요구
+                </h2>
+                <p class="text-slate-600 text-base">
+                    PESTEL, 5 Forces, 글로벌 경쟁사 벤치마킹의 핵심 시사점
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="hd-card p-8 border-t-4 border-t-hd-navy">
+                    <div class="flex items-center space-x-2 text-hd-navy font-bold text-xs uppercase tracking-wider mb-3">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-hd-green"></i>
+                        <span>기술·조달</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">상호운용성과 검증</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        국가별 요구를 반영한 표준 인터페이스와 객관적인 시험·평가 자료를 사전에 철저히 준비합니다.
+                    </p>
+                </div>
+
+                <div class="hd-card p-8 border-t-4 border-t-hd-navy">
+                    <div class="flex items-center space-x-2 text-hd-navy font-bold text-xs uppercase tracking-wider mb-3">
+                        <i data-lucide="target" class="w-4 h-4 text-hd-green"></i>
+                        <span>시장 경쟁</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">대드론 공급사와 대체재</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        통합 실증에서 명확한 고객 수요와 비용 경쟁력을 확인한 사업에 역량을 집중합니다.
+                    </p>
+                </div>
+
+                <div class="hd-card p-8 border-t-4 border-t-hd-green">
+                    <div class="flex items-center space-x-2 text-hd-green font-bold text-xs uppercase tracking-wider mb-3">
+                        <i data-lucide="globe" class="w-4 h-4"></i>
+                        <span>글로벌 경쟁</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">통합 패키지와 유지지원</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        L3Harris와 Saab의 통합 사업을 참고해 국내 플랫폼 실적과 현지 지원을 수출 제안에 결합합니다.
+                    </p>
+                </div>
+
+                <div class="hd-card p-8 border-t-4 border-t-hd-green">
+                    <div class="flex items-center space-x-2 text-hd-green font-bold text-xs uppercase tracking-wider mb-3">
+                        <i data-lucide="file-check-2" class="w-4 h-4"></i>
+                        <span>수출 접근</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">인증과 수출통제</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        제품 개발 초기부터 고객국 인증, 수출허가, 현지 정비 조건을 선제적으로 확인합니다.
+                    </p>
+                </div>
+            </div>
+            <p class="text-xs text-slate-400 mt-6 text-right">출처: 4조 보고서 3·4·7절, NATO 개정 AI 전략, L3Harris·Saab 공개자료</p>
+        </div>
+    </section>
+
+    <!-- 04. GE/McKinsey 포트폴리오 평가 (Marine Tint Section) -->
+    <section id="sec-04" class="py-20 sm:py-24 bg-hd-tint border-y border-slate-200 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+                <div>
+                    <span class="font-en text-xs font-bold tracking-[0.2em] text-hd-green uppercase block mb-2">
+                        04 / PORTFOLIO MATRIX
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-hd-navy tracking-tight mb-2">
+                        시장 매력도와 기존 경쟁력을 함께 평가
+                    </h2>
+                    <p class="text-slate-600 text-base">
+                        GE/McKinsey 포트폴리오 평가 · 5점 척도, 4조 정성 추정
+                    </p>
+                </div>
+
+                <!-- 필터 버튼 그룹 -->
+                <div class="flex flex-wrap gap-2" id="portfolioFilters">
+                    <button onclick="filterPortfolio('all', this)" class="filter-btn px-4 py-2 text-xs font-bold bg-hd-navy text-white transition">전체 (8)</button>
+                    <button onclick="filterPortfolio('invest', this)" class="filter-btn px-4 py-2 text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:border-hd-navy transition">투자·확대</button>
+                    <button onclick="filterPortfolio('selective', this)" class="filter-btn px-4 py-2 text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:border-hd-navy transition">선별·계약</button>
+                    <button onclick="filterPortfolio('core', this)" class="filter-btn px-4 py-2 text-xs font-bold bg-white text-slate-700 border border-slate-300 hover:border-hd-navy transition">고도화·파트너십</button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 shadow-sm overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-hd-navy text-white text-xs uppercase tracking-wider">
+                                <th class="py-4 px-6 font-bold">후보 분야</th>
+                                <th class="py-4 px-6 font-bold w-52">시장 매력도 (5.0)</th>
+                                <th class="py-4 px-6 font-bold w-52">자사 경쟁력 (5.0)</th>
+                                <th class="py-4 px-6 font-bold text-right">권고 방향</th>
+                            </tr>
+                        </thead>
+                        <tbody id="portfolioTableBody" class="divide-y divide-slate-200 text-sm">
+                            <!-- JS 동적 렌더링 -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <p class="text-xs text-slate-500 mt-4 text-right">출처: 4조 보고서 5절. 점수는 공개자료에 근거한 정성 평가.</p>
+        </div>
+    </section>
+
+    <!-- 05. 우주 ISR 전략 (Dark Navy Showcase Section - HD-HHI 지속가능성/비전 섹션 스타일) -->
+    <section id="sec-05" class="py-20 sm:py-24 bg-hd-navy text-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="font-en text-xs font-bold tracking-[0.2em] text-emerald-400 uppercase block mb-2">
+                    05 / SPACE ISR & SAR CONSTELLATION
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">
+                    SAR 군집위성 계약을 우주 ISR의 발판으로
+                </h2>
+                <p class="text-blue-200 text-base">
+                    기존 탑재체 경험을 지상처리와 영상분석으로 연결
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 border border-white/20 bg-white/5 backdrop-blur-sm">
+                <!-- 좌측 계약 하이라이트 -->
+                <div class="lg:col-span-5 p-8 sm:p-10 border-b lg:border-b-0 lg:border-r border-white/20 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3 py-1 text-xs font-bold bg-hd-green text-white mb-4">
+                            단일판매·공급계약 체결 공시 (2026.12.04)
+                        </span>
+                        <h3 class="text-lg font-medium text-blue-200 mb-2">SAR 군집위성 개발 계약</h3>
+                        <div class="font-en text-4xl sm:text-5xl font-extrabold text-white mb-6">
+                            약 <span class="text-emerald-400">3,350억</span> <span class="text-2xl font-sans">원</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-white/15 flex items-center space-x-2 text-sm text-blue-100">
+                        <i data-lucide="calendar" class="w-4 h-4 text-emerald-400"></i>
+                        <span>계약 기간: <strong class="font-en text-white">2026.12.03 – 2031.11.30</strong></span>
+                    </div>
+                </div>
+
+                <!-- 우측 실행 계획 -->
+                <div class="lg:col-span-7 p-8 sm:p-10 flex flex-col justify-center space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 bg-hd-blue flex items-center justify-center shrink-0">
+                            <i data-lucide="layers" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-white mb-1.5">계약 이행 중 확보할 역량</h4>
+                            <p class="text-sm text-blue-100 leading-relaxed">
+                                SAR 탑재체와 체계통합에서 지상 영상처리까지 개발 성과를 축적하여 우주 감시정찰 전주기 역량을 내재화합니다.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="w-10 h-10 bg-hd-green flex items-center justify-center shrink-0">
+                            <i data-lucide="trending-up" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-white mb-1.5">후속 투자 판단</h4>
+                            <p class="text-sm text-blue-100 leading-relaxed">
+                                정부 후속 수요와 영상분석 사업의 수익성을 확인한 뒤 추가 투자 규모를 단계적으로 결정합니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="text-xs text-blue-300/70 mt-4 text-right">출처: 한화시스템 단일판매·공급계약 체결 공시(2026.12.04). 계약기간 전체 금액.</p>
+        </div>
+    </section>
+
+    <!-- 06. 방공과 해양 선별 확장 (White Section) -->
+    <section id="sec-06" class="py-20 sm:py-24 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="font-en text-xs font-bold tracking-[0.2em] text-hd-green uppercase block mb-2">
+                    06 / SELECTIVE EXPANSION
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-hd-navy tracking-tight mb-3">
+                    방공과 해양은 기존 사업에서 선별 확장
+                </h2>
+                <p class="text-slate-600 text-base">
+                    센서, 지휘통제, 전투관리체계 중심으로 참여 범위를 정합니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="hd-card p-8">
+                    <span class="inline-block px-2.5 py-1 text-xs font-bold bg-hd-navy text-white mb-4">인접 확장</span>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">통합 방공 센서 및 C2</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        레이더와 지휘통제 연동을 고도화하고 전체 플랫폼은 파트너와 협력합니다.
+                    </p>
+                </div>
+
+                <div class="hd-card p-8">
+                    <span class="inline-block px-2.5 py-1 text-xs font-bold bg-hd-green text-white mb-4">선별 투자</span>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">해양 유무인 복합체계</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        한화오션과 함정 전투체계 및 해양 무인체계의 공동 사업 가능성을 검토합니다.
+                    </p>
+                </div>
+
+                <div class="hd-card p-8">
+                    <span class="inline-block px-2.5 py-1 text-xs font-bold bg-hd-blue text-white mb-4">유지·수출 확대</span>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">레이더, EO/IR, 함정 CMS</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        기존 제품의 성능개량과 후속 유지지원으로 수출을 확대합니다.
+                    </p>
+                </div>
+
+                <div class="hd-card p-8">
+                    <span class="inline-block px-2.5 py-1 text-xs font-bold bg-slate-700 text-white mb-4">파트너십 중심</span>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">범용 사이버 및 플랫폼 제조</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        계열사 역할과 자본 부담을 고려해 임무특화 기능과 부품 중심으로 참여합니다.
+                    </p>
+                </div>
+            </div>
+            <p class="text-xs text-slate-400 mt-6 text-right">출처: 4조 보고서 6·7·10절 및 한화그룹 사업 포트폴리오</p>
+        </div>
+    </section>
+
+    <!-- 07. 3단계 실행 로드맵 (Marine Tint Section - HD-HHI 연대기/헤리티지 스텝 스타일) -->
+    <section id="sec-07" class="py-20 sm:py-24 bg-hd-tint border-y border-slate-200 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="font-en text-xs font-bold tracking-[0.2em] text-hd-green uppercase block mb-2">
+                    07 / EXECUTION ROADMAP
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-hd-navy tracking-tight mb-3">
+                    실증과 수주를 확인하며 3단계로 확대
+                </h2>
+                <p class="text-slate-600 text-base">
+                    후속 투자는 단계별 검증 기준을 통과한 사업에 배정합니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Phase 1 -->
+                <div class="bg-white border border-slate-200 p-8 flex flex-col justify-between relative">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-hd-navy"></div>
+                    <div>
+                        <span class="font-en text-2xl font-extrabold text-hd-navy block mb-1">2027–2028년</span>
+                        <span class="text-xs font-bold text-hd-green uppercase tracking-wider block mb-4">STEP 01 · 공통 설계와 실증</span>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start space-x-2.5">
+                                <span class="w-1.5 h-1.5 bg-hd-navy mt-2 shrink-0"></span>
+                                <span>C5ISR과 대드론 통합 실증</span>
+                            </li>
+                            <li class="flex items-start space-x-2.5">
+                                <span class="w-1.5 h-1.5 bg-hd-navy mt-2 shrink-0"></span>
+                                <span>SAR 군집위성 개발 계약 이행</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-hd-tint border-l-4 border-l-hd-navy">
+                        <span class="text-xs font-bold text-hd-navy block mb-1">검증 기준 (GATE 1)</span>
+                        <p class="text-xs font-medium text-slate-700">성능·안전·보안 기준 충족 여부 확인</p>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="bg-white border border-slate-200 p-8 flex flex-col justify-between relative">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-hd-blue"></div>
+                    <div>
+                        <span class="font-en text-2xl font-extrabold text-hd-blue block mb-1">2029–2031년</span>
+                        <span class="text-xs font-bold text-hd-green uppercase tracking-wider block mb-4">STEP 02 · 제품화와 수출</span>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start space-x-2.5">
+                                <span class="w-1.5 h-1.5 bg-hd-blue mt-2 shrink-0"></span>
+                                <span>수출형 모듈과 현지 지원 구축</span>
+                            </li>
+                            <li class="flex items-start space-x-2.5">
+                                <span class="w-1.5 h-1.5 bg-hd-blue mt-2 shrink-0"></span>
+                                <span>SAR 체계 및 분석 역량 확보</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-hd-tint border-l-4 border-l-hd-blue">
+                        <span class="text-xs font-bold text-hd-blue block mb-1">검증 기준 (GATE 2)</span>
+                        <p class="text-xs font-medium text-slate-700">고객 수주, 양산 원가와 납기 확인</p>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="bg-white border border-slate-200 p-8 flex flex-col justify-between relative">
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-hd-green"></div>
+                    <div>
+                        <span class="font-en text-2xl font-extrabold text-hd-green block mb-1">2032–2035년</span>
+                        <span class="text-xs font-bold text-hd-navy uppercase tracking-wider block mb-4">STEP 03 · 반복매출 확대</span>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start space-x-2.5">
+                                <span class="w-1.5 h-1.5 bg-hd-green mt-2 shrink-0"></span>
+                                <span>소프트웨어 업데이트와 MRO</span>
+                            </li>
+                            <li class="flex items-start space-x-2.5">
+                                <span class="w-1.5 h-1.5 bg-hd-green mt-2 shrink-0"></span>
+                                <span>위성 데이터 서비스 확대</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-hd-lightGreen border-l-4 border-l-hd-green">
+                        <span class="text-xs font-bold text-hd-green block mb-1">검증 기준 (GATE 3)</span>
+                        <p class="text-xs font-medium text-slate-800">제품별 수익성과 수출 지속성 점검</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-xs text-slate-500 mt-6 text-right">출처: 4조 보고서 9절. 제안 일정.</p>
+        </div>
+    </section>
+
+    <!-- 08. 투자 전 필수 내부 검증 과제 (White Section) -->
+    <section id="sec-08" class="py-20 sm:py-24 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="font-en text-xs font-bold tracking-[0.2em] text-hd-green uppercase block mb-2">
+                    08 / DUE DILIGENCE & VALIDATION
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-hd-navy tracking-tight mb-3">
+                    투자 확대는 고객 수요와 수익성에 달려 있다
+                </h2>
+                <p class="text-slate-600 text-base">
+                    공개자료로 확인하기 어려운 내부 지표는 투자 결정 전에 반드시 검증합니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 border border-slate-200 divide-y sm:divide-y-0 sm:divide-x divide-slate-200 mb-8">
+                <div class="p-6 hover:bg-hd-tint transition">
+                    <span class="font-en text-2xl font-extrabold text-hd-navy block mb-3">01</span>
+                    <h3 class="text-base font-bold text-slate-900 mb-1.5">고객 수요</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">예산 경로와 조달 일정</p>
+                </div>
+                <div class="p-6 hover:bg-hd-tint transition">
+                    <span class="font-en text-2xl font-extrabold text-hd-navy block mb-3">02</span>
+                    <h3 class="text-base font-bold text-slate-900 mb-1.5">실증 가능성</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">기존 자산 활용과 실증 일정</p>
+                </div>
+                <div class="p-6 hover:bg-hd-tint transition">
+                    <span class="font-en text-2xl font-extrabold text-hd-navy block mb-3">03</span>
+                    <h3 class="text-base font-bold text-slate-900 mb-1.5">검증 통과</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">성능·안전·보안과 수출통제 검토</p>
+                </div>
+                <div class="p-6 hover:bg-hd-tint transition">
+                    <span class="font-en text-2xl font-extrabold text-hd-navy block mb-3">04</span>
+                    <h3 class="text-base font-bold text-slate-900 mb-1.5">양산 준비</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">원가와 납기, 현지 지원 계획</p>
+                </div>
+                <div class="p-6 hover:bg-hd-tint transition">
+                    <span class="font-en text-2xl font-extrabold text-hd-green block mb-3">05</span>
+                    <h3 class="text-base font-bold text-slate-900 mb-1.5">수익성</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">후속 SW·MRO 계약 가능성</p>
+                </div>
+            </div>
+
+            <div class="bg-hd-tint border-l-4 border-l-hd-green p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <div class="flex items-center space-x-3">
+                    <i data-lucide="check-square" class="w-5 h-5 text-hd-green shrink-0"></i>
+                    <span class="text-sm font-extrabold text-hd-navy">우선 검증할 내부 자료</span>
+                </div>
+                <p class="text-sm font-medium text-slate-700">
+                    사업별 원가·마진 · 기술성숙도 · 고객별 수주 가능성 · 해외 인증 상태
+                </p>
+            </div>
+            <p class="text-xs text-slate-400 mt-6 text-right">출처: 4조 보고서 9·10절. 공개자료 기반의 외부 전략 분석.</p>
+        </div>
+    </section>
+
+    <!-- 글로벌 기업 푸터 (HD-HHI 다크 네이비 푸터 스타일) -->
+    <footer class="bg-hd-dark text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+            <div>
+                <div class="flex items-center space-x-2 mb-2">
+                    <span class="w-2 h-4 bg-hd-green inline-block transform -skew-x-12"></span>
+                    <span class="font-bold text-white text-base">한화시스템 방산사업 미래 진출·확장 전략</span>
+                </div>
+                <p class="text-xs text-slate-400">
+                    2027–2035년 투자 우선순위와 실행 로드맵 · 4조 전략 발표 (자료 기준일: 2026년 12월 14일)
+                </p>
+            </div>
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="px-4 py-2 border border-slate-700 text-xs font-bold text-white hover:bg-white/10 transition flex items-center space-x-1.5">
+                <span>TOP</span>
+                <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- 마크다운 원문 복사용 숨김 영역 -->
+    <textarea id="rawMarkdown" class="hidden"># 한화시스템 방산사업 미래 진출·확장 전략
+**2027–2035년 투자 우선순위와 실행 로드맵**
+- 발표 주체: 4조 전략 발표
+- 자료 기준일: 2026년 12월 14일
+
+## 01. 핵심 전략 방향: 투자는 C5ISR과 전자전에 집중
+- [집중 투자] AI 기반 C5ISR 및 센서융합: 레이더와 전술통신, 지휘통제를 연결하는 전장관리 소프트웨어를 제품화
+- [집중 투자] 전자전·SIGINT 및 대드론 통합: 전자전 역량을 중심으로 대드론 통합 사업은 고객 수요와 실증 결과에 따라 선별
+- [계약 기반 확대] 우주 ISR 및 영상분석: SAR 탑재체 경험을 바탕으로 지상처리와 영상분석 소프트웨어 역량 확대
+
+## 02. 통합 사업의 출발점은 기존 방산 역량 (2026년 1–9월 연결 실적 및 9월 말 방산 수주잔고)
+- 연결 매출 중 방산 비중: 75.7%
+- 방산 수주잔고: 8조 3,956억 원
+- 연결 매출 중 방산 해외 매출 비중: 7.2%
+- 핵심 경쟁력: 센서와 지휘통제 자산을 함께 제품화할 수 있다 (AESA 레이더, 전자광학, 전술통신, 지휘통제, 전자전, 함정 전투체계 경험)
+
+## 03. 수출 고객은 통합과 현지 지원을 함께 요구
+- 기술·조달 (상호운용성과 검증): 국가별 요구를 반영한 표준 인터페이스와 시험·평가 자료를 준비
+- 시장 경쟁 (대드론 공급사와 대체재): 통합 실증에서 고객 수요와 비용 경쟁력을 확인한 사업에 집중
+- 글로벌 경쟁 (통합 패키지와 유지지원): L3Harris와 Saab의 통합 사업을 참고해 국내 플랫폼 실적과 현지 지원을 수출 제안에 결합
+- 수출 접근 (인증과 수출통제): 제품 개발 초기부터 고객국 인증, 수출허가, 현지 정비 조건을 확인
+
+## 04. 시장 매력도와 기존 경쟁력을 함께 평가 (GE/McKinsey 포트폴리오 평가, 5점 척도)
+- AI C5ISR 및 센서융합: 시장 매력도 4.6 / 자사 경쟁력 4.5 -> 투자·확대
+- 전자전 및 SIGINT: 시장 매력도 4.6 / 자사 경쟁력 4.3 -> 투자·확대
+- 대드론 통합: 시장 매력도 4.8 / 자사 경쟁력 4.2 -> 선택적 집중
+- 우주 ISR 및 SAR: 시장 매력도 4.5 / 자사 경쟁력 4.3 -> 계약 기반 확대
+- 통합 방공 센서 및 C2: 시장 매력도 4.4 / 자사 경쟁력 4.6 -> 핵심사업 고도화
+- 해양 MUM-T: 시장 매력도 4.2 / 자사 경쟁력 4.2 -> 선별 투자
+- AESA 및 EO/IR: 시장 매력도 4.0 / 자사 경쟁력 4.8 -> 유지·수출 확대
+- 범용 사이버 단독: 시장 매력도 4.0 / 자사 경쟁력 3.5 -> 파트너십·내재화
+
+## 05. SAR 군집위성 계약을 우주 ISR의 발판으로
+- SAR 군집위성 개발 계약: 약 3,350억 원 (계약 기간: 2026.12.03–2031.11.30)
+- 계약 이행 중 확보할 역량: SAR 탑재체와 체계통합에서 지상 영상처리까지 개발 성과를 축적
+- 후속 투자 판단: 정부 후속 수요와 영상분석 사업의 수익성을 확인한 뒤 투자 규모를 결정
+
+## 06. 방공과 해양은 기존 사업에서 선별 확장
+- 인접 확장 (통합 방공 센서 및 C2): 레이더와 지휘통제 연동을 고도화하고 전체 플랫폼은 파트너와 협력
+- 선별 투자 (해양 유무인 복합체계): 한화오션과 함정 전투체계 및 해양 무인체계의 공동 사업 가능성 검토
+- 유지·수출 확대 (레이더, EO/IR, 함정 CMS): 기존 제품의 성능개량과 후속 유지지원으로 수출 확대
+- 파트너십 중심 (범용 사이버 및 플랫폼 제조): 계열사 역할과 자본 부담을 고려해 임무특화 기능과 부품 중심으로 참여
+
+## 07. 실증과 수주를 확인하며 3단계로 확대
+- 2027–2028년 (공통 설계와 실증): C5ISR과 대드론 통합 실증, SAR 계약 이행 -> 성능·안전·보안 기준 충족 여부 확인
+- 2029–2031년 (제품화와 수출): 수출형 모듈과 현지 지원 구축, SAR 체계 및 분석 역량 확보 -> 고객 수주, 양산 원가와 납기 확인
+- 2032–2035년 (반복매출 확대): 소프트웨어 업데이트와 MRO, 위성 데이터 서비스 확대 -> 제품별 수익성과 수출 지속성 점검
+
+## 08. 투자 확대는 고객 수요와 수익성에 달려 있다
+- 01 고객 수요: 예산 경로와 조달 일정
+- 02 실증 가능성: 기존 자산 활용과 실증 일정
+- 03 검증 통과: 성능·안전·보안과 수출통제 검토
+- 04 양산 준비: 원가와 납기, 현지 지원 계획
+- 05 수익성: 후속 SW·MRO 계약 가능성
+- 우선 검증할 내부 자료: 사업별 원가·마진, 기술성숙도, 고객별 수주 가능성, 해외 인증 상태</textarea>
+
+    <script>
+        // 포트폴리오 데이터 (HD-HHI 브랜드 컬러 배지 매핑)
+        const portfolioData = [
+            { name: "AI C5ISR 및 센서융합", market: 4.6, comp: 4.5, action: "투자·확대", category: "invest", badge: "bg-hd-navy text-white" },
+            { name: "전자전 및 SIGINT", market: 4.6, comp: 4.3, action: "투자·확대", category: "invest", badge: "bg-hd-navy text-white" },
+            { name: "대드론 통합", market: 4.8, comp: 4.2, action: "선택적 집중", category: "selective", badge: "bg-hd-green text-white" },
+            { name: "우주 ISR 및 SAR", market: 4.5, comp: 4.3, action: "계약 기반 확대", category: "selective", badge: "bg-hd-blue text-white" },
+            { name: "통합 방공 센서 및 C2", market: 4.4, comp: 4.6, action: "핵심사업 고도화", category: "core", badge: "bg-emerald-50 text-hd-green border border-hd-green/30" },
+            { name: "해양 MUM-T", market: 4.2, comp: 4.2, action: "선별 투자", category: "selective", badge: "bg-hd-green text-white" },
+            { name: "AESA 및 EO/IR", market: 4.0, comp: 4.8, action: "유지·수출 확대", category: "core", badge: "bg-slate-100 text-slate-800 border border-slate-300" },
+            { name: "범용 사이버 단독", market: 4.0, comp: 3.5, action: "파트너십·내재화", category: "core", badge: "bg-slate-100 text-slate-600 border border-slate-300" }
+        ];
+
+        function renderPortfolio(filter = 'all') {
+            const tbody = document.getElementById('portfolioTableBody');
+            tbody.innerHTML = '';
+
+            const filtered = filter === 'all' 
+                ? portfolioData 
+                : portfolioData.filter(item => item.category === filter);
+
+            filtered.forEach(item => {
+                const marketPct = (item.market / 5) * 100;
+                const compPct = (item.comp / 5) * 100;
+
+                const row = `
+                    <tr class="hover:bg-hd-tint/70 transition">
+                        <td class="py-4 px-6 font-bold text-slate-900 whitespace-nowrap">${item.name}</td>
+                        <td class="py-4 px-6">
+                            <div class="flex items-center space-x-3">
+                                <span class="font-en font-bold text-hd-navy w-7">${item.market.toFixed(1)}</span>
+                                <div class="w-24 sm:w-32 h-2 bg-slate-200 overflow-hidden">
+                                    <div class="h-full bg-hd-navy" style="width: ${marketPct}%"></div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="py-4 px-6">
+                            <div class="flex items-center space-x-3">
+                                <span class="font-en font-bold text-hd-green w-7">${item.comp.toFixed(1)}</span>
+                                <div class="w-24 sm:w-32 h-2 bg-slate-200 overflow-hidden">
+                                    <div class="h-full bg-hd-green" style="width: ${compPct}%"></div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="py-4 px-6 text-right whitespace-nowrap">
+                            <span class="px-3 py-1 text-xs font-bold inline-block ${item.badge}">${item.action}</span>
+                        </td>
+                    </tr>
+                `;
+                tbody.insertAdjacentHTML('beforeend', row);
+            });
+        }
+
+        function filterPortfolio(category, btnEl) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-hd-navy', 'text-white');
+                btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+            });
+            btnEl.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+            btnEl.classList.add('bg-hd-navy', 'text-white');
+            renderPortfolio(category);
+        }
+
+        function copyMarkdown() {
+            const textarea = document.getElementById('rawMarkdown');
+            textarea.classList.remove('hidden');
+            textarea.select();
+            document.execCommand('copy');
+            textarea.classList.add('hidden');
+
+            const copyText = document.getElementById('copyText');
+            copyText.innerText = '복사 완료!';
+            setTimeout(() => {
+                copyText.innerText = 'MD 원문 복사';
+            }, 2000);
+        }
+
+        window.onload = function() {
+            lucide.createIcons();
+            renderPortfolio('all');
+        };
+    </script>
+</body>
+</html>
